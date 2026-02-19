@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Chave
+  - mover
+  - porta
+  - ponto
+  - destruir
+  - Ponto01
+  - Ponto02
+  - plat
+  - Inimigo01
+  - Inimigo02
+  - Inimigo03
+  - Inimigo04
+  - Inimigo05
+  - destruir01
+  - armadilha
+  - morte
+  - maca
+  - banana
+  - cenoura
+  - tomate
+  - portal01
+  - portal02
+  - portal03
+  - portal04
+  - porta02
+  - BonusVida
+  - BonusVelocidade
+  - BonusPulo
+  - BonusEscudo
+  - BonusMoeda
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

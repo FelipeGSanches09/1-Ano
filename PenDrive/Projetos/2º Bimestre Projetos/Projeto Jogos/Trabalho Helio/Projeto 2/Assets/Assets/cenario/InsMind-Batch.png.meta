@@ -1,0 +1,911 @@
+fileFormatVersion: 2
+guid: 5288aed25d84459478e9ee382f5b9202
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: InsMind-Batch_0
+    21300002: InsMind-Batch_1
+    21300004: InsMind-Batch_2
+    21300006: InsMind-Batch_3
+    21300008: InsMind-Batch_4
+    21300010: InsMind-Batch_5
+    21300012: InsMind-Batch_6
+    21300014: InsMind-Batch_7
+    21300016: InsMind-Batch_8
+    21300018: InsMind-Batch_9
+    21300020: InsMind-Batch_10
+    21300022: InsMind-Batch_11
+    21300024: InsMind-Batch_12
+    21300026: InsMind-Batch_13
+    21300028: InsMind-Batch_14
+    21300030: InsMind-Batch_15
+    21300032: InsMind-Batch_16
+    21300034: InsMind-Batch_17
+    21300036: InsMind-Batch_18
+    21300038: InsMind-Batch_19
+    21300040: InsMind-Batch_20
+    21300042: InsMind-Batch_21
+    21300044: InsMind-Batch_22
+    21300046: InsMind-Batch_23
+    21300048: InsMind-Batch_24
+    21300050: InsMind-Batch_25
+    21300052: InsMind-Batch_26
+    21300054: InsMind-Batch_27
+    21300056: InsMind-Batch_28
+    21300058: InsMind-Batch_29
+    21300060: InsMind-Batch_30
+    21300062: InsMind-Batch_31
+    21300064: InsMind-Batch_32
+    21300066: InsMind-Batch_33
+    21300068: InsMind-Batch_34
+    21300070: InsMind-Batch_35
+    21300072: InsMind-Batch_36
+    21300074: InsMind-Batch_37
+    21300076: InsMind-Batch_38
+    21300078: InsMind-Batch_39
+    21300080: InsMind-Batch_40
+    21300082: InsMind-Batch_41
+    21300084: InsMind-Batch_42
+    21300086: InsMind-Batch_43
+    21300088: InsMind-Batch_44
+    21300090: InsMind-Batch_45
+    21300092: InsMind-Batch_46
+    21300094: InsMind-Batch_47
+    21300096: InsMind-Batch_48
+    21300098: InsMind-Batch_49
+    21300100: InsMind-Batch_50
+    21300102: InsMind-Batch_51
+    21300104: InsMind-Batch_52
+    21300106: InsMind-Batch_53
+    21300108: InsMind-Batch_54
+  externalObjects: {}
+  serializedVersion: 4
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -1
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InsMind-Batch_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 196
+        width: 48
+        height: 104
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 196
+        width: 51
+        height: 104
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_2
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 196
+        width: 51
+        height: 77
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_3
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 196
+        width: 48
+        height: 74
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_4
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 196
+        width: 49
+        height: 82
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_5
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 263
+        width: 19
+        height: 10
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_6
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 263
+        width: 28
+        height: 13
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 263
+        width: 29
+        height: 15
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_8
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 263
+        width: 33
+        height: 21
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_9
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 196
+        width: 38
+        height: 67
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_10
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 228
+        width: 51
+        height: 22
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 228
+        width: 58
+        height: 25
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 99
+        width: 35
+        height: 66
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_13
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 99
+        width: 36
+        height: 70
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 99
+        width: 52
+        height: 87
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 99
+        width: 42
+        height: 77
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 99
+        width: 48
+        height: 80
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_17
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 99
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_18
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 122
+        width: 26
+        height: 20
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_19
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 122
+        width: 14
+        height: 83
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_20
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 122
+        width: 12
+        height: 92
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_21
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 122
+        width: 17
+        height: 42
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 122
+        width: 30
+        height: 52
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_23
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 122
+        width: 50
+        height: 76
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_24
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 74
+        width: 6
+        height: 4
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 74
+        width: 6
+        height: 4
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_26
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 74
+        width: 8
+        height: 5
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_27
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 74
+        width: 8
+        height: 7
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_28
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 74
+        width: 10
+        height: 7
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_29
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 74
+        width: 12
+        height: 9
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_30
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 74
+        width: 11
+        height: 10
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_31
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 73
+        width: 11
+        height: 8
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_32
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 32
+        width: 10
+        height: 33
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_33
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 32
+        width: 10
+        height: 33
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_34
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 56
+        width: 8
+        height: 4
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_35
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 56
+        width: 10
+        height: 6
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_36
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 56
+        width: 11
+        height: 6
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_37
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 56
+        width: 15
+        height: 9
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_38
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 56
+        width: 16
+        height: 8
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_39
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 56
+        width: 18
+        height: 9
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 56
+        width: 23
+        height: 12
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_41
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 56
+        width: 25
+        height: 10
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 32
+        width: 22
+        height: 10
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_43
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 32
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_44
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 33
+        width: 24
+        height: 20
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_45
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 33
+        width: 18
+        height: 13
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_46
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 33
+        width: 24
+        height: 20
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_47
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 33
+        width: 17
+        height: 13
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_48
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 32
+        width: 7
+        height: 4
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_49
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 32
+        width: 9
+        height: 6
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_50
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 32
+        width: 9
+        height: 5
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_51
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 32
+        width: 11
+        height: 6
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_52
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 32
+        width: 15
+        height: 7
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_53
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 32
+        width: 16
+        height: 9
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: InsMind-Batch_54
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 16
+        width: 66
+        height: 30
+      alignment: 9
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    outline: []
+    physicsShape: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
